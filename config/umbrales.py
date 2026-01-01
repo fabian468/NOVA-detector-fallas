@@ -1,0 +1,7 @@
+# =========================
+# FUNCIONES DC BOX
+# =========================
+UMBRAL_LIMITACION = 0.4
+UMBRAL_TIEMPO_LIMITACION = 0.5
+UMBRAL_BAJA_LIMITADA = 0.5
+UMBRAL_TIEMPO_BAJA_LIMITADA = 0.25
