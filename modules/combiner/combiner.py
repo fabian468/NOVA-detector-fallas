@@ -191,9 +191,9 @@ def extraer_codigo_dcbox(texto):
     return texto
 
 
-def comparar_dcbox(url, ventana, estado_label, progress_frame, progress_bar, progress_label):
+def comparar_dcbox(ventana, estado_label, progress_frame, progress_bar, progress_label):
     """Compara archivos históricos vs nuevos de DC BOX."""
-    historico = url
+    historico = False
     
     if not historico:
         historico = filedialog.askopenfilename(title="Seleccionar archivo histórico DC BOX",
