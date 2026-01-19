@@ -1,3 +1,10 @@
 {
-    
+    "dcBox":{
+        "130 Molina": {
+            "2-2-01":"https://portal.solarpark-online.com/#/en/p/site/a41edde5-bf65-410e-ac5c-179bebf4d9ba/browser?treeSegment=33f4481c-6ab7-11eb-aa5f-42010afa015a",
+            "2-2-02":"https://portal.solarpark-online.com/#/en/p/site/a41edde5-bf65-410e-ac5c-179bebf4d9ba/browser?treeSegment=33f45974-6ab7-11eb-aa5f-42010afa015a"
+        },
+        "127 Linares": {
+            "1.01.CB02":"https://portal.solarpark-online.com/#/en/p/site/d55f1db5-5e3d-40da-862b-df4b6746615a/browser?treeSegment=e5cdd57a-c46d-11eb-8994-42010afa015a"
+        }
 }
